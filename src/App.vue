@@ -21,7 +21,7 @@
       <div class="container-fluid">
 
           <router-link class="navbar-brand" to="/inicio">
-            <img src="./img/logo_insti.png" alt="" style="height: 60px; width: 200px;">
+            <img src="./assets/images/logo_insti.png" alt="" style="height: 60px; width: 200px;">
           </router-link>
 
 
@@ -60,8 +60,6 @@
                 <ul class="dropdown-menu" aria-labelledby="userDropdown">
                   <li><router-link class="dropdown-item" to="/librosbyIdUser">Listar préstamos de usuario</router-link></li>
                   <li><router-link class="dropdown-item" to="/librosDisponibles">Listar libros disponibles</router-link></li>
-                  <li><a class="dropdown-item" href="#">Solicitar préstamo</a></li>
-                  <li><a class="dropdown-item" href="#">Devolver préstamo</a></li>
                 </ul>
               </li>
             </ul>
